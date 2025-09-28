@@ -1,0 +1,127 @@
+[
+    {
+        "id": 1,
+        "nom": "Martin",
+        "prenom": "Sophie",
+        "date_naissance": "2005-04-12",
+        "email": "sophie.martin@example.com",
+        "cours_ids": [
+            101,
+            102
+        ]
+    },
+    {
+        "id": 2,
+        "nom": "Durand",
+        "prenom": "Lucas",
+        "date_naissance": "2006-07-25",
+        "email": "lucas.durand@example.com",
+        "cours_ids": [
+            101
+        ]
+    },
+    {
+        "id": 3,
+        "nom": "Bernard",
+        "prenom": "Emma",
+        "date_naissance": "2005-11-03",
+        "email": "emma.bernard@example.com",
+        "cours_ids": [
+            103
+        ]
+    },
+    {
+        "id": 4,
+        "nom": "Petit",
+        "prenom": "Noah",
+        "date_naissance": "2007-02-18",
+        "email": "noah.petit@example.com",
+        "cours_ids": [
+            102,
+            103
+        ]
+    },
+    {
+        "id": 5,
+        "nom": "Robert",
+        "prenom": "Léa",
+        "date_naissance": "2006-09-09",
+        "email": "lea.robert@example.com",
+        "cours_ids": [
+            101,
+            103
+        ]
+    },
+    {
+        "id": 6,
+        "nom": "Moreau",
+        "prenom": "Clara",
+        "date_naissance": "2005-01-22",
+        "email": "clara.moreau@example.com",
+        "cours_ids": [
+            104
+        ]
+    },
+    {
+        "id": 7,
+        "nom": "Laurent",
+        "prenom": "Hugo",
+        "date_naissance": "2007-06-15",
+        "email": "hugo.laurent@example.com",
+        "cours_ids": [
+            101,
+            104
+        ]
+    },
+    {
+        "id": 8,
+        "nom": "Simon",
+        "prenom": "Chloé",
+        "date_naissance": "2006-12-30",
+        "email": "chloe.simon@example.com",
+        "cours_ids": [
+            102
+        ]
+    },
+    {
+        "id": 9,
+        "nom": "Lefevre",
+        "prenom": "Gabriel",
+        "date_naissance": "2005-09-05",
+        "email": "gabriel.lefevre@example.com",
+        "cours_ids": [
+            103,
+            104
+        ]
+    },
+    {
+        "id": 10,
+        "nom": "Nguyen",
+        "prenom": "Anna",
+        "date_naissance": "2007-04-11",
+        "email": "anna.nguyen@example.com",
+        "cours_ids": [
+            101,
+            102,
+            104
+        ]
+    },
+    {
+        "id": 11,
+        "nom": "Dupont",
+        "prenom": "Jean",
+        "email": "jean.dupont@example.com"
+    },
+    {
+        "id": 12,
+        "nom": "Jihen",
+        "prenom": "Hadhri",
+        "email": "HadhriJihen@gmail.com"
+    },
+    {
+        "id": "13",
+        "nom": "Jihen",
+        "prenom": "Hadhri",
+        "email": "HadhriJihen@gmail.com"
+    }
+]

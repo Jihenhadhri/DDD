@@ -1,0 +1,27 @@
+{
+    "utilisateurs": [
+        {
+            "id": 1,
+            "prenom": "Jihen",
+            "nom": "Hadhri",
+            "email": "hadhrijihen5@gmail.com",
+            "mdp_hash": "e1568ab351410f1020ce1b5ccf95354020b7610dc14b6afbd5e157de878e8e3e"
+        },
+        {
+            "id": 2,
+            "prenom": "Rihem",
+            "nom": "hadhri",
+            "email": "rihmehadhri@gmail.com",
+            "mdp_hash": "f3b34b85183abb975935168616702036c3ab7bd80940461b3bde8f1a663db679",
+            "role": "admin"
+        },
+        {
+            "id": 3,
+            "prenom": "Rami",
+            "nom": "Hadhri",
+            "email": "Hadhrirami@gmail",
+            "mdp_hash": "2ded48e5b54e6d5f587f14db14a2fe4ec0da730d00e1eaa1e53df29f11652cca",
+            "role": "prof"
+        }
+    ]
+}

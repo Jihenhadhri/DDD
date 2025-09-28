@@ -1,0 +1,97 @@
+[
+    {
+        "eleve_id": 1,
+        "notes": {
+            "math": 7,
+            "francais": 12,
+            "physique": 14,
+            "Informatique": 6
+        }
+    },
+    {
+        "eleve_id": 2,
+        "notes": {
+            "math": 18,
+            "francais": 14,
+            "physique": 16
+        }
+    },
+    {
+        "eleve_id": 3,
+        "notes": {
+            "math": 13,
+            "francais": 16,
+            "physique": 12
+        }
+    },
+    {
+        "eleve_id": 4,
+        "notes": {
+            "math": 17,
+            "francais": 15,
+            "physique": 18
+        }
+    },
+    {
+        "eleve_id": 5,
+        "notes": {
+            "math": 12,
+            "francais": 10,
+            "physique": 11
+        }
+    },
+    {
+        "eleve_id": 6,
+        "notes": {
+            "math": 14,
+            "francais": 13,
+            "physique": 15
+        }
+    },
+    {
+        "eleve_id": 7,
+        "notes": {
+            "math": 19,
+            "francais": 17,
+            "physique": 18
+        }
+    },
+    {
+        "eleve_id": 8,
+        "notes": {
+            "math": 16,
+            "francais": 14,
+            "physique": 15
+        }
+    },
+    {
+        "eleve_id": 9,
+        "notes": {
+            "math": 10,
+            "francais": 12,
+            "physique": 11
+        }
+    },
+    {
+        "eleve_id": 10,
+        "notes": {
+            "math": 15,
+            "francais": 13,
+            "physique": 14
+        }
+    },
+    {
+        "eleve_id": 11,
+        "notes": {
+            "histoire": 13,
+            "math": 18
+        }
+    },
+    {
+        "eleve_id": 12,
+        "notes": {
+            "Informatique": 10,
+            "math": 15
+        }
+    }
+]
