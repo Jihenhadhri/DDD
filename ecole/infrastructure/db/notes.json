@@ -93,5 +93,17 @@
             "Informatique": 10,
             "math": 15
         }
+    },
+    {
+        "eleve_id": 17,
+        "notes": {
+            "Francais": 15.0
+        }
+    },
+    {
+        "eleve_id": 15,
+        "notes": {
+            "Math": 10.0
+        }
     }
 ]

@@ -123,5 +123,37 @@
         "nom": "Jihen",
         "prenom": "Hadhri",
         "email": "HadhriJihen@gmail.com"
+    },
+    {
+        "id": 14,
+        "nom": "Turki",
+        "prenom": "emna",
+        "date_naissance": "30/10/2000",
+        "email": "Emnaturki@gmail.com",
+        "cours_ids": []
+    },
+    {
+        "id": 15,
+        "nom": "kerrouche",
+        "prenom": "rachad",
+        "date_naissance": "04/08/2001",
+        "email": "kerroucherachad@gmail.com",
+        "cours_ids": []
+    },
+    {
+        "id": 16,
+        "nom": "Rami",
+        "prenom": "Boubakar",
+        "date_naissance": "31/10/1998",
+        "email": "ramiboubakar@yahoo.fr",
+        "cours_ids": []
+    },
+    {
+        "id": 17,
+        "nom": "hammami",
+        "prenom": "eya",
+        "date_naissance": "30/07/2002",
+        "email": "Eyahammami@yahoo.fr",
+        "cours_ids": []
     }
 ]
