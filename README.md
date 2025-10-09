@@ -83,26 +83,34 @@ ecole/
 ``` compte/
 │
 ├── domain/
+│   ├── __init__.py
 │   ├── entite/
+│   │   ├── __init__.py
 │   │   └── utilisateur_entite.py             
 │   └── repository/
+│       ├── __init__.py
 │       └── utilisateur_repository_interface.py  
 │
 ├── infrastructure/
+│   ├── __init__.py
 │   ├── utilisateur_repository.py             
 │   └── db/
+│       ├── __init__.py
 │       └── utilisateurs.json                 
 │
 ├── usecases/
+│   ├── __init__.py
 │   ├── ajouter_utilisateur.py
 │   ├── authentifier_utilisateur.py
 │   └── verifier_droit.py
 │
 ├── test/
+│   ├── __init__.py
 │   ├── conftest.py                          
 │   ├── test_ajouter_utilisateur.py
 │   ├── test_utilisateur_entite.py
 │   └── test_json_format.py
+
 ```
 
 ## Domain
