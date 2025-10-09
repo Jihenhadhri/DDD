@@ -26,6 +26,8 @@ pip install -r requirements.txt
 
 ## Structure du projet 
 
+## Module Ecole 
+
 ```
 ecole/
 │
@@ -76,6 +78,32 @@ ecole/
 ├── container.py                
 └── README.md
 ```
+## Module Compte
+
+``` compte/
+│
+├── domain/
+│   ├── entite/
+│   │   └── utilisateur_entite.py             
+│   └── repository/
+│       └── utilisateur_repository_interface.py  
+│
+├── infrastructure/
+│   ├── utilisateur_repository.py             
+│   └── db/
+│       └── utilisateurs.json                 
+│
+├── usecases/
+│   ├── ajouter_utilisateur.py
+│   ├── authentifier_utilisateur.py
+│   └── verifier_droit.py
+│
+├── test/
+│   ├── conftest.py                          
+│   ├── test_ajouter_utilisateur.py
+│   ├── test_utilisateur_entite.py
+│   └── test_json_format.py
+```
 
 ## Domain
 
@@ -84,11 +112,18 @@ Il représente le **cœur métier** de l’application.
 
 Voici les principaux composants du domaine de ce projet :
 
+Pour Ecole : 
+
 - **EleveEntity** : représente un élève avec ses informations personnelles et les cours auxquels il est inscrit.
 - **ProfEntity** : représente un professeur et la matière qu’il enseigne.
 - **CoursEntity** : représente un cours et le professeur associé.
 - **EleveRepositoryInterface** : définit les méthodes pour gérer les élèves (ajout, récupération) sans dépendre d’une implémentation concrète.
 
+Pour Compte :
+
+- **UserEntity** : représente un utilisateur avec email, mot de passe et rôle (élève, professeur, admin).
+
+- **UtilisateurRepositoryInterface** : définit les méthodes pour gérer les utilisateurs sans dépendre d’une implémentation concrète.
 ---
 
 ## Infrastructure
@@ -98,12 +133,19 @@ Elle est responsable de la **persistance des données**, mais ne contient pas de
 
 Voici les principaux composants de l’infrastructure :
 
+Pour Ecole : 
+
 - **EleveRepository** : gère la persistance des élèves (ajout et récupération) dans `eleves.json`.
 - **CoursRepository** : gère la persistance des cours dans `cours.json`.
 - **NotesRepository** : gère la persistance des notes des élèves dans `notes.json`.
 - **ProfesseurRepository** : gère la persistance des professeurs dans `professeurs.json`.
 - **db/** : dossier contenant les fichiers JSON simulant la base de données (`eleves.json`, `cours.json`, `notes.json`, `professeurs.json`).
 
+Pour Compte : 
+
+- **UtilisateurRepository** : gère la persistance des utilisateurs dans `utilisateurs.json`.
+
+- **db/** : contient `utilisateurs.json` simulant la base de données des comptes.
 ---
 
 ## UseCases
@@ -112,6 +154,8 @@ Les use cases contiennent la logique métier et sont isolés de l’infrastructu
 
 Voici les principaux use cases de ce projet :
 
+Pour Ecole : 
+
 - **AjouterEleve** : ajoute un nouvel élève après avoir vérifié que l’ID n’existe pas déjà.
 - **RecupererInformationEleve** : récupère les informations complètes d’un élève à partir de son ID.
 - **AjouterNoteEleve** : ajoute  une note pour un élève.
@@ -119,14 +163,30 @@ Voici les principaux use cases de ce projet :
 - **CalculerDiplomeEleve** : calcule si l’élève a obtenu son diplôme en fonction de la moyenne de ses notes.
 - **ListerCours** : liste tous les cours disponibles avec le nom du professeur associé.
 
+Pour Compte : 
+
+- **AjouterUtilisateurUseCase** : ajoute un utilisateur après avoir vérifié que l’email ou l’ID n’existent pas déjà.
+
+- **AuthentifierUtilisateurUseCase** : vérifie la correspondance email / mot de passe.
+
+- **VerifierDroitsUseCase** : vérifie si un utilisateur peut effectuer une action donnée
+
+
+
 
 ## Démarrage 
 
-Pour démarrer le projet,  il suffit de lancer le script principal : 
+Pour exécuter les usecases de l'École, il suffit de lancer le script principal :
 
 ``` bash 
 python main.py 
 ```
+Pour exécuter les usecases du module Compte, il suffit de lancer le script principal :
+
+``` bash 
+python main2.py 
+```
+
 ## Tests
 
 Tests unitaires avec **pytest**, organisés selon le pattern **Given/When/Then**.
@@ -147,3 +207,17 @@ Pour générer un rapport HTML:
 pip install pytest-html
 pytest --html=rapport_tests.html -v
 ```
+
+## Couverture des tests
+
+Pour mesurer la couverture des tests avec pytest-cov, il faut installer le module :
+
+```bash
+pip install pytest-cov
+``` 
+Lancer les tests avec coverage pour École et Compte : 
+
+
+```bash
+pytest --cov=ecole --cov=compte --cov-report html -v
+``` 
