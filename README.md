@@ -166,13 +166,8 @@ Pour Ecole :
 Pour Compte : 
 
 - **AjouterUtilisateurUseCase** : ajoute un utilisateur après avoir vérifié que l’email ou l’ID n’existent pas déjà.
-
 - **AuthentifierUtilisateurUseCase** : vérifie la correspondance email / mot de passe.
-
 - **VerifierDroitsUseCase** : vérifie si un utilisateur peut effectuer une action donnée
-
-
-
 
 ## Démarrage 
 
@@ -186,7 +181,6 @@ Pour exécuter les usecases du module Compte, il suffit de lancer le script prin
 ``` bash 
 python main2.py 
 ```
-
 ## Tests
 
 Tests unitaires avec **pytest**, organisés selon le pattern **Given/When/Then**.
@@ -221,3 +215,8 @@ Lancer les tests avec coverage pour École et Compte :
 ```bash
 pytest --cov=ecole --cov=compte --cov-report html -v
 ``` 
+## Cloner le dépôt GitHub
+
+```bash
+git clone https://github.com/Jihenhadhri/DDD.git
+```  
