@@ -8,10 +8,8 @@ DB_PATH = os.path.join(os.path.dirname(__file__), "db", "utilisateurs.json")
 class UtilisateurRepository(UserRepositoryInterface):
 
     def __init__(self):
-        # Crée le dossier db/ si besoin
         os.makedirs(os.path.dirname(DB_PATH), exist_ok=True)
 
-        # Crée le fichier JSON vide si besoin
         if not os.path.exists(DB_PATH):
             with open(DB_PATH, "w", encoding="utf-8") as f:
                 json.dump({"utilisateurs": []}, f, ensure_ascii=False, indent=4)
@@ -26,7 +24,7 @@ class UtilisateurRepository(UserRepositoryInterface):
 
     def ajouter_utilisateur(self, user: UserEntity) -> None:
         data = self._load_data()
-        data["utilisateurs"].append(user.__dict__)  # On stocke l'entité en dict
+        data["utilisateurs"].append(user.__dict__)  
         self._save_data(data)
 
     def recuperer_utilisateur_par_id(self, user_id: int) -> UserEntity | None:

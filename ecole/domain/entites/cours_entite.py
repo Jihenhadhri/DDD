@@ -9,6 +9,6 @@ class CoursEntity:
 
     def cours_est_toujours_enseigne_a_ecole(self, eleve:list): 
         for eleve in eleve: 
-            if eleve.a_le_cours(self.id):  # on délègue la vérification à l'élève
+            if eleve.a_le_cours(self.id):  
                 return True
             return False

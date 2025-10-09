@@ -31,18 +31,15 @@ class EleveRepository(EleveRepositoryInterface):
         file_path = os.path.join(os.path.dirname(__file__), "db", "eleves.json")
         eleves = self._charger_fichier_json(file_path)
 
-        # Vérifier doublon
         if any(int(e["id"]) == int(eleve["id"]) for e in eleves):
             raise ValueError(f"Un élève avec l'ID {eleve['id']} existe déjà.")
 
-        # Ajouter
         eleves.append(eleve)
 
-        # Écriture JSON
         with open(file_path, "w", encoding="utf-8") as f:
             json.dump(eleves, f, indent=4, ensure_ascii=False)
 
-        # Mise à jour mémoire
+
         ELEVES.append(eleve)
 
     @staticmethod

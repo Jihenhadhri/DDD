@@ -1,6 +1,3 @@
-# ecole/usecases/recuperer_notes_eleve.py
-
-
 class RecupererNotesEleve:
     def __init__(self, notes_repository):
         self.notes_repository = notes_repository

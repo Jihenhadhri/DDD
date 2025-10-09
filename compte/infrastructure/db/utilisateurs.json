@@ -30,14 +30,6 @@
             "email": "eyahammami@gmail.com",
             "mdp_hash": "048921013052351451d8609b1abaefb6e73d2fb62c68de01ca3749b41376913d",
             "role": "eleve"
-        },
-        {
-            "id": 4,
-            "prenom": "Sami",
-            "nom": "Haddad",
-            "email": "sami@example.com",
-            "mdp_hash": "f8638b979b2f4f793ddb6dbd197e0ee25a7a6ea32b0ae22f5e3c5d119d839e75",
-            "role": "eleve"
         }
     ]
 }

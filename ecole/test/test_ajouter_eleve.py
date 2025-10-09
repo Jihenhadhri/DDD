@@ -18,5 +18,4 @@ class TestAjouterEleve:
         usecase.execute(eleve)
 
         # THEN
-        # Vérifie que la méthode ajouter_eleve a bien été appelée avec l'élève fourni
         repo.ajouter_eleve.assert_called_once_with(eleve)

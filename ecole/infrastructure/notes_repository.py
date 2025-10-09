@@ -18,7 +18,6 @@ class NotesRepository:
         with open(self.file_path, "w", encoding="utf-8") as f:
             json.dump(data, f, indent=4, ensure_ascii=False)
 
-    # méthode pour récupérer les notes d'un élève
     def recuperer_notes_par_eleve(self, eleve_id: int) -> dict | None:
         data = self._charger_json()
         for item in data:
@@ -35,6 +34,7 @@ class NotesRepository:
                 item["notes"][matiere] = note
                 self._sauver_json(data)
                 return
-         # Si l'élève n'existe pas encore
+            
+            
         data.append({"eleve_id": eleve_id, "notes": {matiere: note}})
         self._sauver_json(data)

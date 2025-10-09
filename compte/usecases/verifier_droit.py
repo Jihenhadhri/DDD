@@ -9,7 +9,6 @@ class VerifierDroitsUseCase:
         if not user:
             return False
 
-        # Définition des droits
         droits = {
             "admin": ["ajouter_utilisateur", "lister_utilisateurs", "supprimer_utilisateur"],
             "prof": ["consulter_cours", "lister_utilisateurs"],

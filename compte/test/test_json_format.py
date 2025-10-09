@@ -8,7 +8,6 @@ def utilisateur_repo(tmp_path):
     repo = UtilisateurRepository()
     repo.DB_PATH = str(db_path)
     
-    # Création d'un fichier JSON vide
     with open(db_path, "w", encoding="utf-8") as f:
         json.dump({"utilisateurs": []}, f)
     
